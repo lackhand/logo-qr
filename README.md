@@ -1,6 +1,6 @@
 # logo-qr
 
-Embed central single or multi-layer SVG and raster logos inside crisp, scannable square-module QR codes — producing both high-DPI `.png` and pure-vector `.svg` files for web, stickers, posters, and apparel.
+Embed central single or multi-layer SVG and raster logos inside scannable square-module QR codes — producing both high-DPI `.png` and pure-vector `.svg` files for web, stickers, posters, and apparel.
 
 ## Highlights
 
