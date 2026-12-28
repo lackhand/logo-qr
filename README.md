@@ -83,7 +83,3 @@ export_logo_qr_svg(design, rendered, "out.svg")
 ```bash
 make test
 ```
-
-## License
-
-MIT
