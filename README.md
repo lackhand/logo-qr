@@ -4,7 +4,7 @@ Embed central single or multi-layer SVG and raster logos inside scannable square
 
 ## Highlights
 
-- **Exact Clean URLs (No Fragment Hacks)**: Defaults to Reed-Solomon Error Correction Level **`H`** (`30%` recovery) and uses **Russ Cox QArt $\mathbb{F}_2$ Gaussian elimination** (`post_terminator` mode) to steer free padding bits behind the center cutout to match emblem luminance without modifying your payload.
+- **Exact URLs (No Fragment Hacks)**: Defaults to Reed-Solomon Error Correction Level **`H`** (`30%` recovery) and uses **Russ Cox QArt $\mathbb{F}_2$ Gaussian elimination** (`post_terminator` mode) to steer free padding bits behind the center cutout to match emblem luminance without modifying your payload.
 - **Standard Crisp Square QR Modules**: Emits sharp `1×1` square data modules and standard `7×7` square finder patterns (merged into a single compact `<path id="qr-modules">` in `.svg` exports) for maximum camera reliability.
 - **Arbitrary Multi-Layer Logos (`--logo` + `--layer`)**:
   - Pass `--logo` multiple times to draw centered overlapping layers in draw order (`0, 1, ...`).
